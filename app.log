@@ -1,0 +1,285 @@
+2025-08-02 08:40:03,615 - INFO - Loaded API key: AIzaSyBowvanN2Uv3qPzLEk0ZMrioADDXXPBZx0
+2025-08-02 08:40:03,615 - INFO - Loaded API URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-02 08:40:03,615 - INFO - Config loaded from: config.ini
+2025-08-02 08:40:03,615 - INFO - Loaded screenshot grouping time: 10s
+2025-08-02 08:40:03,615 - INFO - Loaded typing speed: 0.05s
+2025-08-02 08:40:03,733 - INFO - Hotkeys registered (screenshot: ctrl+print_screen, pause: F8, resume: F7, stop: F9)
+2025-08-02 08:40:03,733 - INFO - AI Screenshot Assistant started (no GUI mode). Use hotkeys to control.
+2025-08-02 08:40:03,733 - INFO - AI Screenshot Assistant running in background. Press Ctrl+C to exit.
+2025-08-02 08:43:05,394 - INFO - Screenshot size: 0.19 MB
+2025-08-02 08:43:05,394 - INFO - Screenshot captured: screenshot_20250802_084305.png
+2025-08-02 08:43:05,394 - INFO - Screenshot captured
+2025-08-02 08:43:05,394 - INFO - Sending 1 screenshots to Gemini API
+2025-08-02 08:43:48,288 - INFO - Successfully received response from Gemini API
+2025-08-02 08:43:48,288 - INFO - Gemini API response received. Auto-typing...
+2025-08-02 08:43:54,293 - INFO - Auto-typing paused
+2025-08-02 08:44:16,174 - INFO - Auto-typing paused
+2025-08-02 08:44:29,438 - INFO - Auto-typing resumed
+2025-08-02 08:45:26,365 - INFO - Auto-typing completed
+2025-08-02 11:06:29,348 - INFO - Loaded API key: AIzaSyBowvanN2Uv3qPzLEk0ZMrioADDXXPBZx0
+2025-08-02 11:06:29,350 - INFO - Loaded API URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-02 11:06:29,350 - INFO - Config loaded from: config.ini
+2025-08-02 11:06:29,350 - INFO - Loaded screenshot grouping time: 10s
+2025-08-02 11:06:29,350 - INFO - Loaded typing speed: 0.05s
+2025-08-02 11:06:29,699 - INFO - Hotkeys registered (screenshot: ctrl+print_screen, pause: F8, resume: F7, stop: F9)
+2025-08-02 11:06:29,699 - INFO - AI Screenshot Assistant started (no GUI mode). Use hotkeys to control.
+2025-08-02 11:06:29,699 - INFO - AI Screenshot Assistant running in background. Press Ctrl+C to exit.
+2025-08-02 11:08:18,518 - INFO - Screenshot size: 0.16 MB
+2025-08-02 11:08:18,518 - INFO - Screenshot captured: screenshot_20250802_110818.png
+2025-08-02 11:08:18,518 - INFO - Screenshot captured
+2025-08-02 11:08:18,518 - INFO - Sending 1 screenshots to Gemini API
+2025-08-02 11:08:35,455 - INFO - Successfully received response from Gemini API
+2025-08-02 11:08:35,460 - INFO - Gemini API response received. Auto-typing...
+2025-08-02 11:09:49,230 - INFO - Auto-typing completed
+2025-08-02 11:15:47,824 - INFO - Loaded API key: AIzaSyBowvanN2Uv3qPzLEk0ZMrioADDXXPBZx0
+2025-08-02 11:15:47,824 - INFO - Loaded API URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-02 11:15:47,824 - INFO - Config loaded from: config.ini
+2025-08-02 11:15:47,824 - INFO - Loaded screenshot grouping time: 10s
+2025-08-02 11:15:47,824 - INFO - Loaded typing speed: 0.05s
+2025-08-02 11:15:48,046 - INFO - Hotkeys registered (screenshot: ctrl+print_screen, pause: F8, resume: F7, stop: F9)
+2025-08-02 11:15:48,046 - INFO - AI Screenshot Assistant started (no GUI mode). Use hotkeys to control.
+2025-08-02 11:15:48,046 - INFO - AI Screenshot Assistant running in background. Press Ctrl+C to exit.
+2025-08-02 11:17:12,965 - INFO - Screenshot size: 0.23 MB
+2025-08-02 11:17:12,965 - INFO - Screenshot captured: screenshot_20250802_111712.png
+2025-08-02 11:17:12,965 - INFO - Screenshot captured
+2025-08-02 11:17:12,965 - INFO - Sending 1 screenshots to Gemini API
+2025-08-02 11:17:19,611 - INFO - Successfully received response from Gemini API
+2025-08-02 11:17:19,611 - INFO - Gemini API response received. Auto-typing...
+2025-08-02 11:18:24,399 - INFO - Auto-typing paused
+2025-08-02 11:18:24,816 - INFO - Auto-typing stopped
+2025-08-02 11:18:24,917 - INFO - Auto-typing completed
+2025-08-03 11:41:04,318 - INFO - Loaded API key: AIzaSyBowvanN2Uv3qPzLEk0ZMrioADDXXPBZx0
+2025-08-03 11:41:04,318 - INFO - Loaded API URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-03 11:41:04,318 - INFO - Config loaded from: config.ini
+2025-08-03 11:41:04,318 - INFO - Loaded screenshot grouping time: 10s
+2025-08-03 11:41:04,318 - INFO - Loaded typing speed: 0.05s
+2025-08-03 11:41:04,495 - INFO - Hotkeys registered (screenshot: ctrl+print_screen, pause: F8, resume: F7, stop: F9)
+2025-08-03 11:41:04,495 - INFO - AI Screenshot Assistant started (no GUI mode). Use hotkeys to control.
+2025-08-03 11:41:04,495 - INFO - AI Screenshot Assistant running in background. Press Ctrl+C to exit.
+2025-08-03 11:43:01,741 - INFO - Screenshot size: 0.12 MB
+2025-08-03 11:43:01,741 - INFO - Screenshot captured: screenshot_20250803_114301.png
+2025-08-03 11:43:01,766 - INFO - Screenshot captured
+2025-08-03 11:43:01,766 - INFO - Sending 1 screenshots to Gemini API
+2025-08-03 11:43:12,836 - INFO - Successfully received response from Gemini API
+2025-08-03 11:43:12,838 - INFO - Gemini API response received. Auto-typing...
+2025-08-03 11:47:40,709 - INFO - Auto-typing completed
+2025-08-03 12:00:16,440 - INFO - Screenshot size: 0.17 MB
+2025-08-03 12:00:16,442 - INFO - Screenshot captured: screenshot_20250803_120016.png
+2025-08-03 12:00:16,442 - INFO - Screenshot captured
+2025-08-03 12:00:16,442 - INFO - Sending 1 screenshots to Gemini API
+2025-08-03 12:00:21,645 - INFO - Successfully received response from Gemini API
+2025-08-03 12:00:21,645 - INFO - Gemini API response received. Auto-typing...
+2025-08-03 12:01:41,348 - INFO - Auto-typing completed
+2025-08-03 12:01:59,105 - INFO - Screenshot size: 0.22 MB
+2025-08-03 12:01:59,106 - INFO - Screenshot captured: screenshot_20250803_120159.png
+2025-08-03 12:01:59,108 - INFO - Screenshot captured
+2025-08-03 12:01:59,108 - INFO - Sending 1 screenshots to Gemini API
+2025-08-03 12:02:06,814 - INFO - Successfully received response from Gemini API
+2025-08-03 12:02:06,814 - INFO - Gemini API response received. Auto-typing...
+2025-08-03 12:03:22,645 - INFO - Auto-typing completed
+2025-08-03 12:09:48,968 - INFO - Loaded API key: AIzaSyBowvanN2Uv3qPzLEk0ZMrioADDXXPBZx0
+2025-08-03 12:09:48,968 - INFO - Loaded API URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-03 12:09:48,968 - INFO - Config loaded from: config.ini
+2025-08-03 12:09:48,968 - INFO - Loaded screenshot grouping time: 10s
+2025-08-03 12:09:48,968 - INFO - Loaded typing speed: 0.05s
+2025-08-03 12:09:49,138 - INFO - Hotkeys registered (screenshot: ctrl+print_screen, pause: F8, resume: F7, stop: F9)
+2025-08-03 12:09:49,139 - INFO - AI Screenshot Assistant started (no GUI mode). Use hotkeys to control.
+2025-08-03 12:09:49,139 - INFO - AI Screenshot Assistant running in background. Press Ctrl+C to exit.
+2025-08-03 12:10:04,299 - INFO - Screenshot size: 0.17 MB
+2025-08-03 12:10:04,299 - INFO - Screenshot captured: screenshot_20250803_121004.png
+2025-08-03 12:10:04,303 - INFO - Screenshot captured
+2025-08-03 12:10:04,311 - INFO - Sending 1 screenshots to Gemini API
+2025-08-03 12:10:11,653 - INFO - Successfully received response from Gemini API
+2025-08-03 12:10:11,653 - INFO - Gemini API response received. Auto-typing...
+2025-08-03 12:10:47,596 - INFO - Auto-typing paused
+2025-08-03 12:10:50,924 - INFO - Auto-typing paused
+2025-08-03 12:15:14,112 - INFO - Loaded API key: AIzaSyBowvanN2Uv3qPzLEk0ZMrioADDXXPBZx0
+2025-08-03 12:15:14,112 - INFO - Loaded API URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-03 12:15:14,112 - INFO - Config loaded from: config.ini
+2025-08-03 12:15:14,112 - INFO - Loaded screenshot grouping time: 10s
+2025-08-03 12:15:14,114 - INFO - Loaded typing speed: 0.05s
+2025-08-03 12:15:14,265 - INFO - Hotkeys registered (screenshot: ctrl+print_screen, pause: F8, resume: F7, stop: F9)
+2025-08-03 12:15:14,265 - INFO - AI Screenshot Assistant started (no GUI mode). Use hotkeys to control.
+2025-08-03 12:15:14,265 - INFO - AI Screenshot Assistant running in background. Press Ctrl+C to exit.
+2025-08-03 12:15:30,329 - INFO - Auto-typing resumed
+2025-08-03 12:15:34,811 - INFO - Auto-typing resumed
+2025-08-03 12:15:35,361 - INFO - Auto-typing resumed
+2025-08-03 12:15:35,391 - INFO - Auto-typing resumed
+2025-08-03 12:15:35,426 - INFO - Auto-typing resumed
+2025-08-03 12:15:36,123 - INFO - Auto-typing paused
+2025-08-03 12:15:37,480 - INFO - Auto-typing stopped
+2025-08-03 12:15:44,093 - INFO - Auto-typing resumed
+2025-08-03 12:15:44,235 - INFO - Auto-typing resumed
+2025-08-03 12:15:44,375 - INFO - Auto-typing resumed
+2025-08-03 12:15:44,530 - INFO - Auto-typing resumed
+2025-08-03 12:15:44,644 - INFO - Auto-typing resumed
+2025-08-03 12:15:47,215 - INFO - Screenshot size: 0.17 MB
+2025-08-03 12:15:47,217 - INFO - Screenshot captured: screenshot_20250803_121547.png
+2025-08-03 12:15:47,218 - INFO - Screenshot captured
+2025-08-03 12:15:47,219 - INFO - Sending 1 screenshots to Gemini API
+2025-08-03 12:15:53,606 - INFO - Successfully received response from Gemini API
+2025-08-03 12:15:53,614 - INFO - Gemini API response received. Auto-typing...
+2025-08-03 12:16:25,593 - INFO - Auto-typing paused
+2025-08-03 12:21:47,890 - INFO - Loaded API key: AIzaSyBowvanN2Uv3qPzLEk0ZMrioADDXXPBZx0
+2025-08-03 12:21:47,892 - INFO - Loaded API URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-03 12:21:47,892 - INFO - Config loaded from: config.ini
+2025-08-03 12:21:47,892 - INFO - Loaded screenshot grouping time: 10s
+2025-08-03 12:21:47,892 - INFO - Loaded typing speed: 0.05s
+2025-08-03 12:21:48,061 - INFO - Hotkeys registered (screenshot: ctrl+print_screen, pause: F8, resume: F7, stop: F9)
+2025-08-03 12:21:48,061 - INFO - AI Screenshot Assistant started (no GUI mode). Use hotkeys to control.
+2025-08-03 12:21:48,061 - INFO - AI Screenshot Assistant running in background. Press Ctrl+C to exit.
+2025-08-03 12:21:54,241 - INFO - Screenshot size: 0.17 MB
+2025-08-03 12:21:54,241 - INFO - Screenshot captured: screenshot_20250803_122154.png
+2025-08-03 12:21:54,241 - INFO - Screenshot captured
+2025-08-03 12:21:54,241 - INFO - Sending 1 screenshots to Gemini API
+2025-08-03 12:22:00,278 - INFO - Successfully received response from Gemini API
+2025-08-03 12:22:00,282 - INFO - Gemini API response received. Auto-typing...
+2025-08-03 12:22:28,773 - INFO - Auto-typing paused
+2025-08-03 12:22:30,476 - INFO - Auto-typing paused
+2025-08-03 12:26:48,817 - INFO - Loaded API key: AIzaSyBowvanN2Uv3qPzLEk0ZMrioADDXXPBZx0
+2025-08-03 12:26:48,817 - INFO - Loaded API URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-03 12:26:48,817 - INFO - Config loaded from: config.ini
+2025-08-03 12:26:48,817 - INFO - Loaded screenshot grouping time: 10s
+2025-08-03 12:26:48,819 - INFO - Loaded typing speed: 0.05s
+2025-08-03 12:26:48,940 - INFO - Hotkeys registered (screenshot: ctrl+print_screen, pause: F8, resume: F7, stop: F9)
+2025-08-03 12:26:48,940 - INFO - AI Screenshot Assistant started (no GUI mode). Use hotkeys to control.
+2025-08-03 12:26:48,940 - INFO - AI Screenshot Assistant running in background. Press Ctrl+C to exit.
+2025-08-03 12:27:09,835 - INFO - Screenshot size: 0.17 MB
+2025-08-03 12:27:09,835 - INFO - Screenshot captured: screenshot_20250803_122709.png
+2025-08-03 12:27:09,837 - INFO - Screenshot captured
+2025-08-03 12:27:09,837 - INFO - Sending 1 screenshots to Gemini API
+2025-08-03 12:27:16,190 - INFO - Successfully received response from Gemini API
+2025-08-03 12:27:16,192 - INFO - Gemini API response received. Auto-typing...
+2025-08-03 12:27:40,067 - INFO - Auto-typing paused
+2025-08-03 12:27:42,984 - INFO - Auto-typing paused
+2025-08-03 12:28:01,908 - INFO - Auto-typing resumed
+2025-08-03 12:28:37,043 - INFO - Auto-typing paused
+2025-08-03 12:28:39,257 - INFO - Auto-typing paused
+2025-08-03 12:28:42,418 - INFO - Auto-typing paused
+2025-08-03 12:28:43,238 - INFO - Auto-typing paused
+2025-08-03 12:55:56,309 - INFO - Loaded API key: AIzaSyBowvanN2Uv3qPzLEk0ZMrioADDXXPBZx0
+2025-08-03 12:55:56,309 - INFO - Loaded API URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-03 12:55:56,309 - INFO - Config loaded from: config.ini
+2025-08-03 12:55:56,309 - INFO - Loaded screenshot grouping time: 10s
+2025-08-03 12:55:56,309 - INFO - Loaded typing speed: 0.05s
+2025-08-03 12:55:56,556 - INFO - Hotkeys registered (screenshot: ctrl+print_screen, pause: F8, resume: F7, stop: F9)
+2025-08-03 12:55:56,556 - INFO - AI Screenshot Assistant started (no GUI mode). Use hotkeys to control.
+2025-08-03 12:55:56,556 - INFO - AI Screenshot Assistant running in background. Press Ctrl+C to exit.
+2025-08-03 12:57:23,026 - INFO - Screenshot size: 0.17 MB
+2025-08-03 12:57:23,026 - INFO - Screenshot captured: screenshot_20250803_125723.png
+2025-08-03 12:57:23,141 - INFO - Screenshot captured
+2025-08-03 12:57:23,141 - INFO - Sending 1 screenshots to Gemini API
+2025-08-03 12:57:34,088 - INFO - Successfully received response from Gemini API
+2025-08-03 12:57:34,090 - INFO - Gemini API response received. Auto-typing...
+2025-08-03 12:58:33,129 - INFO - Auto-typing paused
+2025-08-03 12:58:35,424 - INFO - Auto-typing paused
+2025-08-03 12:58:37,277 - INFO - Auto-typing paused
+2025-08-03 13:35:52,969 - INFO - Loaded API key: AIzaSyBowvanN2Uv3qPzLEk0ZMrioADDXXPBZx0
+2025-08-03 13:35:52,969 - INFO - Loaded API URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-03 13:35:52,969 - INFO - Config loaded from: config.ini
+2025-08-03 13:35:52,971 - INFO - Loaded screenshot grouping time: 10s
+2025-08-03 13:35:52,971 - INFO - Loaded typing speed: 0.05s
+2025-08-03 13:35:53,099 - INFO - Hotkeys registered (screenshot: ctrl+print_screen, pause: F8, resume: F7, stop: F9)
+2025-08-03 13:35:53,099 - INFO - AI Screenshot Assistant started (no GUI mode). Use hotkeys to control.
+2025-08-03 13:35:53,099 - INFO - AI Screenshot Assistant running in background. Press Ctrl+C to exit.
+2025-08-03 13:37:04,410 - INFO - Screenshot size: 0.10 MB
+2025-08-03 13:37:04,410 - INFO - Screenshot captured: screenshot_20250803_133704.png
+2025-08-03 13:37:04,410 - INFO - Screenshot captured
+2025-08-03 13:37:04,418 - INFO - Sending 1 screenshots to Gemini API
+2025-08-03 13:37:13,191 - INFO - Successfully received response from Gemini API
+2025-08-03 13:37:13,191 - INFO - Gemini API response received. Auto-typing...
+2025-08-03 13:37:56,334 - INFO - Auto-typing paused
+2025-08-03 13:37:57,860 - INFO - Auto-typing paused
+2025-08-03 13:43:35,512 - INFO - Loaded API key: AIzaSyBowvanN2Uv3qPzLEk0ZMrioADDXXPBZx0
+2025-08-03 13:43:35,512 - INFO - Loaded API URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-03 13:43:35,512 - INFO - Config loaded from: config.ini
+2025-08-03 13:43:35,512 - INFO - Loaded screenshot grouping time: 10s
+2025-08-03 13:43:35,512 - INFO - Loaded typing speed: 0.05s
+2025-08-03 13:43:35,728 - INFO - Hotkeys registered (screenshot: ctrl+print_screen, pause: F8, resume: F7, stop: F9)
+2025-08-03 13:43:35,728 - INFO - AI Screenshot Assistant started (no GUI mode). Use hotkeys to control.
+2025-08-03 13:43:35,728 - INFO - AI Screenshot Assistant running in background. Press Ctrl+C to exit.
+2025-08-03 13:43:40,848 - INFO - Screenshot size: 0.10 MB
+2025-08-03 13:43:40,848 - INFO - Screenshot captured: screenshot_20250803_134340.png
+2025-08-03 13:43:40,849 - INFO - Screenshot captured
+2025-08-03 13:43:40,849 - INFO - Sending 1 screenshots to Gemini API
+2025-08-03 13:43:49,305 - INFO - Successfully received response from Gemini API
+2025-08-03 13:43:49,307 - INFO - Gemini API response received. Auto-typing...
+2025-08-03 13:46:44,357 - INFO - Auto-typing paused
+2025-08-03 13:46:46,474 - INFO - Auto-typing paused
+2025-08-03 13:46:48,020 - INFO - Auto-typing paused
+2025-08-03 13:46:48,797 - INFO - Auto-typing paused
+2025-08-03 13:46:49,358 - INFO - Auto-typing paused
+2025-08-03 13:46:49,386 - INFO - Auto-typing paused
+2025-08-03 13:46:49,422 - INFO - Auto-typing paused
+2025-08-03 13:46:49,452 - INFO - Auto-typing paused
+2025-08-03 13:46:49,484 - INFO - Auto-typing paused
+2025-08-03 13:46:49,514 - INFO - Auto-typing paused
+2025-08-03 13:46:49,546 - INFO - Auto-typing paused
+2025-08-03 13:46:49,577 - INFO - Auto-typing paused
+2025-08-03 13:46:49,609 - INFO - Auto-typing paused
+2025-08-03 13:46:49,634 - INFO - Auto-typing paused
+2025-08-03 13:46:49,674 - INFO - Auto-typing paused
+2025-08-03 13:46:49,702 - INFO - Auto-typing paused
+2025-08-03 13:46:49,738 - INFO - Auto-typing paused
+2025-08-03 13:46:49,768 - INFO - Auto-typing paused
+2025-08-03 13:46:49,800 - INFO - Auto-typing paused
+2025-08-03 13:46:49,842 - INFO - Auto-typing paused
+2025-08-03 13:46:49,876 - INFO - Auto-typing paused
+2025-08-03 13:46:49,908 - INFO - Auto-typing paused
+2025-08-03 13:46:49,941 - INFO - Auto-typing paused
+2025-08-03 13:46:49,971 - INFO - Auto-typing paused
+2025-08-03 13:46:50,003 - INFO - Auto-typing paused
+2025-08-03 13:46:50,033 - INFO - Auto-typing paused
+2025-08-03 13:47:01,941 - INFO - Auto-typing resumed
+2025-08-03 13:47:19,302 - INFO - Auto-typing completed
+2025-08-03 16:32:38,479 - INFO - Loaded API key: AIzaSyBowvanN2Uv3qPzLEk0ZMrioADDXXPBZx0
+2025-08-03 16:32:38,479 - INFO - Loaded API URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-03 16:32:38,479 - INFO - Config loaded from: config.ini
+2025-08-03 16:32:38,480 - INFO - Loaded screenshot grouping time: 10s
+2025-08-03 16:32:38,480 - INFO - Loaded typing speed: 0.05s
+2025-08-03 16:32:38,581 - INFO - Hotkeys registered (screenshot: ctrl+print_screen, pause: F8, resume: F7, stop: F9)
+2025-08-03 16:32:38,581 - INFO - AI Screenshot Assistant started (no GUI mode). Use hotkeys to control.
+2025-08-03 16:32:38,581 - INFO - AI Screenshot Assistant running in background. Press Ctrl+C to exit.
+2025-08-03 16:32:54,689 - INFO - Loaded API key: AIzaSyBowvanN2Uv3qPzLEk0ZMrioADDXXPBZx0
+2025-08-03 16:32:54,689 - INFO - Loaded API URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-03 16:32:54,689 - INFO - Config loaded from: config.ini
+2025-08-03 16:32:54,689 - INFO - Loaded screenshot grouping time: 10s
+2025-08-03 16:32:54,689 - INFO - Loaded typing speed: 0.05s
+2025-08-03 16:32:54,769 - INFO - Hotkeys registered (screenshot: ctrl+print_screen, pause: F8, resume: F7, stop: F9)
+2025-08-03 16:32:54,769 - INFO - AI Screenshot Assistant started (no GUI mode). Use hotkeys to control.
+2025-08-03 16:32:54,769 - INFO - AI Screenshot Assistant running in background. Press Ctrl+C to exit.
+2025-08-03 16:35:34,995 - INFO - Screenshot size: 0.18 MB
+2025-08-03 16:35:34,996 - INFO - Screenshot captured: screenshot_20250803_163534.png
+2025-08-03 16:35:34,997 - INFO - Screenshot captured
+2025-08-03 16:35:34,998 - INFO - Sending 1 screenshots to Gemini API
+2025-08-03 16:35:41,996 - INFO - Successfully received response from Gemini API
+2025-08-03 16:35:41,998 - INFO - Gemini API response received. Auto-typing...
+2025-08-03 16:36:41,467 - INFO - Auto-typing completed
+2025-08-03 16:36:57,876 - INFO - Screenshot size: 0.17 MB
+2025-08-03 16:36:57,877 - INFO - Screenshot captured: screenshot_20250803_163657.png
+2025-08-03 16:36:57,879 - INFO - Screenshot captured
+2025-08-03 16:36:57,879 - INFO - Sending 1 screenshots to Gemini API
+2025-08-03 16:37:04,632 - INFO - Successfully received response from Gemini API
+2025-08-03 16:37:04,633 - INFO - Gemini API response received. Auto-typing...
+2025-08-03 16:38:00,796 - INFO - Auto-typing completed
+2025-08-03 16:38:20,529 - INFO - Screenshot size: 0.17 MB
+2025-08-03 16:38:20,529 - INFO - Screenshot captured: screenshot_20250803_163820.png
+2025-08-03 16:38:20,532 - INFO - Screenshot captured
+2025-08-03 16:38:20,532 - INFO - Sending 1 screenshots to Gemini API
+2025-08-03 16:38:30,295 - INFO - Successfully received response from Gemini API
+2025-08-03 16:38:30,297 - INFO - Gemini API response received. Auto-typing...
+2025-08-03 16:39:40,646 - INFO - Auto-typing completed
+2025-08-03 16:40:04,751 - INFO - Screenshot size: 0.22 MB
+2025-08-03 16:40:04,752 - INFO - Screenshot captured: screenshot_20250803_164004.png
+2025-08-03 16:40:04,753 - INFO - Screenshot captured
+2025-08-03 16:40:04,754 - INFO - Sending 1 screenshots to Gemini API
+2025-08-03 16:40:13,080 - INFO - Successfully received response from Gemini API
+2025-08-03 16:40:13,083 - INFO - Gemini API response received. Auto-typing...
+2025-08-03 16:41:22,551 - INFO - Auto-typing completed
+2025-08-03 16:41:32,617 - INFO - Screenshot size: 0.15 MB
+2025-08-03 16:41:32,617 - INFO - Screenshot captured: screenshot_20250803_164132.png
+2025-08-03 16:41:32,619 - INFO - Screenshot captured
+2025-08-03 16:41:32,619 - INFO - Sending 1 screenshots to Gemini API
+2025-08-03 16:43:13,881 - INFO - Successfully received response from Gemini API
+2025-08-03 16:43:13,884 - INFO - Gemini API response received. Auto-typing...
+2025-08-03 16:44:24,391 - INFO - Auto-typing completed
